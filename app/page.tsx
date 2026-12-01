@@ -32,7 +32,7 @@ export default function HomePage() {
       </section>
 
       {/* Quote */}
-      <section className="border-b border-border bg-background py-24">
+      <section className="border-b border-border bg-background py-20">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <span className="font-serif text-6xl leading-none text-bordeaux">&ldquo;</span>
           <blockquote className="mt-2 text-balance font-serif text-2xl italic leading-snug md:text-3xl">
@@ -45,7 +45,7 @@ export default function HomePage() {
       </section>
 
       {/* Time & place */}
-      <section className="bg-background py-24">
+      <section className="bg-background py-20">
         <div className="mx-auto max-w-3xl px-6">
           <div>
             <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bordeaux">Terroir</p>
@@ -67,7 +67,7 @@ export default function HomePage() {
       </section>
 
       {/* Estate */}
-      <section className="bg-background py-24">
+      <section className="border-t border-border bg-background py-20">
         <div className="mx-auto max-w-3xl px-6">
           <div>
             <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bordeaux">Familia</p>
