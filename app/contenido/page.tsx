@@ -20,7 +20,7 @@ export default function AboutPage() {
 
       <section className="bg-background py-16 md:py-20">
         <div className="mx-auto max-w-5xl space-y-12 px-6 md:space-y-16">
-          <p className="max-w-4xl text-pretty font-serif text-xl leading-relaxed text-foreground/85 md:text-2xl">
+          <p className="max-w-4xl text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
             Nuestra historia comienza en Carate Brianza, un pequeño pueblo ubicado a 27 kilómetros de Milán, Italia. Allí vivía Luciano Fumagalli, quien aprendió el oficio de hacer vino para compartirlo con su familia y su comunidad. De él heredamos no solo herramientas que todavía conservamos, sino también una pasión por la vitivinicultura que perdura hasta hoy.
           </p>
 
@@ -34,16 +34,16 @@ export default function AboutPage() {
                 className="object-cover"
               />
             </div>
-            <p className="text-pretty font-serif text-xl leading-relaxed text-foreground/85 md:text-2xl">
+            <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
               Años más tarde, Luciano emigró a Argentina, donde formó su familia y transmitió a su hijo Pablo los primeros conocimientos sobre el mundo del vino. Así, una tradición que había comenzado en Italia encontró una nueva tierra donde continuar creciendo.
             </p>
           </div>
 
           <div className="max-w-4xl space-y-6">
-            <p className="text-pretty font-serif text-xl leading-relaxed text-foreground/85 md:text-2xl">
+            <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
               Hoy, Pablo y su hijo Marco damos continuidad a esa historia a través de este proyecto familiar. En cada vino buscamos mantener vivo ese legado, combinando nuestras raíces con nuestra propia manera de entender y disfrutar la vitivinicultura.
             </p>
-            <p className="font-serif text-xl italic leading-relaxed text-bordeaux md:text-2xl">
+            <p className="font-serif text-lg italic leading-relaxed text-bordeaux md:text-xl">
               Esperamos que disfruten nuestros vinos tanto como nosotros disfrutamos hacerlos.
             </p>
           </div>
