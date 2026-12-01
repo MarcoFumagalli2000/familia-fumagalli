@@ -1,81 +1,51 @@
-'use client'
-
 import Image from 'next/image'
-import { useLanguage } from '@/components/language-provider'
 
-const articleImages = ['/images/harvest.png', '/images/wine-pour.png', '/images/tasting.png']
-const galleryImages = [
-  { src: '/images/vineyard-rows.png', alt: 'Hileras de viñas' },
-  { src: '/images/barrel-room.png', alt: 'Sala de barricas' },
-  { src: '/images/estate.png', alt: 'La bodega' },
-  { src: '/images/tasting.png', alt: 'Degustación en la terraza' },
-  { src: '/images/harvest.png', alt: 'Vendimia' },
-  { src: '/images/hero.png', alt: 'Viñedos al atardecer' },
-]
-
-export default function MediaPage() {
-  const { t } = useLanguage()
-
+export default function AboutPage() {
   return (
     <>
-      {/* Page header */}
-      <section className="border-b border-border bg-footer py-20">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bordeaux">{t.media.kicker}</p>
-          <h1 className="text-balance font-serif text-5xl leading-tight md:text-6xl">
-            {t.media.title}
-          </h1>
-          <p className="mx-auto mt-6 max-w-xl text-pretty leading-relaxed text-muted-foreground">
-            {t.media.intro}
+      <section className="relative flex min-h-[42vh] items-center justify-center overflow-hidden">
+        <Image
+          src="/images/tandil-sierras.avif"
+          alt=""
+          fill
+          priority
+          className="scale-105 object-cover blur-[3px]"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-black/45" />
+        <h1 className="relative px-6 text-center font-serif text-5xl text-white md:text-6xl">
+          Quienes somos
+        </h1>
+      </section>
+
+      <section className="bg-background py-16 md:py-20">
+        <div className="mx-auto max-w-5xl space-y-12 px-6 md:space-y-16">
+          <p className="max-w-4xl text-pretty font-serif text-xl leading-relaxed text-foreground/85 md:text-2xl">
+            Nuestra historia comienza en Carate Brianza, un pequeño pueblo ubicado a 27 kilómetros de Milán, Italia. Allí vivía Luciano Fumagalli, quien aprendió el oficio de hacer vino para compartirlo con su familia y su comunidad. De él heredamos no solo herramientas que todavía conservamos, sino también una pasión por la vitivinicultura que perdura hasta hoy.
           </p>
-        </div>
-      </section>
 
-      {/* Articles */}
-      <section className="bg-background py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="grid gap-10 md:grid-cols-3">
-            {t.media.articles.map((article, i) => (
-              <article key={article.title} className="group flex flex-col">
-                <div className="relative aspect-3/2 overflow-hidden">
-                  <Image
-                    src={articleImages[i % articleImages.length] || '/placeholder.svg'}
-                    alt={article.title}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <div className="mt-5 flex items-center gap-3 text-xs uppercase tracking-[0.2em]">
-                  <span className="text-bordeaux">{article.tag}</span>
-                  <span className="text-muted-foreground">{article.date}</span>
-                </div>
-                <h2 className="mt-3 text-balance font-serif text-2xl leading-snug">
-                  {article.title}
-                </h2>
-                <p className="mt-3 leading-relaxed text-muted-foreground">{article.desc}</p>
-              </article>
-            ))}
+          <div className="grid items-center gap-8 md:grid-cols-[0.9fr_1.1fr] md:gap-12">
+            <div className="relative aspect-[4/3] overflow-hidden">
+              <Image
+                src="/images/luciano-fumagalli.png"
+                alt="Luciano Fumagalli, cuya tradición familiar inspiró el proyecto"
+                fill
+                sizes="(min-width: 768px) 40vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <p className="text-pretty font-serif text-xl leading-relaxed text-foreground/85 md:text-2xl">
+              Años más tarde, Luciano emigró a Argentina, donde formó su familia y transmitió a su hijo Pablo los primeros conocimientos sobre el mundo del vino. Así, una tradición que había comenzado en Italia encontró una nueva tierra donde continuar creciendo.
+            </p>
           </div>
-        </div>
-      </section>
 
-      {/* Gallery */}
-      <section className="border-t border-border bg-footer py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <h2 className="mb-12 text-center font-serif text-4xl leading-tight md:text-5xl">
-            {t.media.galleryTitle}
-          </h2>
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
-            {galleryImages.map((img) => (
-              <div key={img.alt} className="relative aspect-square overflow-hidden">
-                <Image
-                  src={img.src || '/placeholder.svg'}
-                  alt={img.alt}
-                  fill
-                  className="object-cover transition-transform duration-500 hover:scale-105"
-                />
-              </div>
-            ))}
+          <div className="max-w-4xl space-y-6">
+            <p className="text-pretty font-serif text-xl leading-relaxed text-foreground/85 md:text-2xl">
+              Hoy, Pablo y su hijo Marco damos continuidad a esa historia a través de este proyecto familiar. En cada vino buscamos mantener vivo ese legado, combinando nuestras raíces con nuestra propia manera de entender y disfrutar la vitivinicultura.
+            </p>
+            <p className="font-serif text-xl italic leading-relaxed text-bordeaux md:text-2xl">
+              Esperamos que disfruten nuestros vinos tanto como nosotros disfrutamos hacerlos.
+            </p>
           </div>
         </div>
       </section>
