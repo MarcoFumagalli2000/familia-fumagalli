@@ -19,7 +19,7 @@ export default function AboutPage() {
       </section>
 
       <section className="bg-background py-16 md:py-20">
-        <div className="mx-auto max-w-5xl space-y-12 px-6 md:space-y-16">
+        <div className="mx-auto max-w-5xl space-y-8 px-6 md:space-y-10">
           <p className="max-w-4xl text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
             Nuestra historia comienza en Carate Brianza, un pequeño pueblo ubicado a 27 kilómetros de Milán, Italia. Allí vivía Luciano Fumagalli, quien aprendió el oficio de hacer vino para compartirlo con su familia y su comunidad. De él heredamos no solo herramientas que todavía conservamos, sino también una pasión por la vitivinicultura que perdura hasta hoy.
           </p>
@@ -39,7 +39,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="max-w-4xl space-y-6">
+          <div className="max-w-4xl space-y-4">
             <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
               Hoy, Pablo y su hijo Marco damos continuidad a esa historia a través de este proyecto familiar. En cada vino buscamos mantener vivo ese legado, combinando nuestras raíces con nuestra propia manera de entender y disfrutar la vitivinicultura.
             </p>
