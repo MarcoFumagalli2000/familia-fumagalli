@@ -3,7 +3,7 @@ import Image from 'next/image'
 export default function AboutPage() {
   return (
     <>
-      <section className="relative flex min-h-[42vh] items-center justify-center overflow-hidden">
+      <section className="relative flex min-h-[34vh] items-center justify-center overflow-hidden">
         <Image
           src="/images/tandil-sierras.avif"
           alt=""
