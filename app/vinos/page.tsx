@@ -36,13 +36,24 @@ export default function WinesPage() {
 
       {/* Winery story */}
       <section className="bg-background py-12 md:py-20">
-        <div className="mx-auto max-w-4xl space-y-5 px-6">
-          <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
-            {t.wines.terroirBody}
-          </p>
-          <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
-            {t.wines.tastingBody}
-          </p>
+        <div className="mx-auto grid max-w-6xl items-center gap-6 px-6 md:grid-cols-[0.95fr_1.05fr] md:gap-12">
+          <div className="relative aspect-[4/3] overflow-hidden">
+            <Image
+              src="/images/vinedo-sur-mendoza.png"
+              alt="Viñedos del sur de Mendoza frente a la cordillera"
+              fill
+              sizes="(min-width: 768px) 45vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+          <div className="space-y-5">
+            <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
+              {t.wines.terroirBody}
+            </p>
+            <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
+              {t.wines.tastingBody}
+            </p>
+          </div>
         </div>
       </section>
 
