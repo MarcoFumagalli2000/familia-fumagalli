@@ -55,12 +55,9 @@ export default function AboutPage() {
             <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
               Hoy, Pablo y su hijo Marco damos continuidad a esa historia a través de este proyecto familiar. En cada vino buscamos mantener vivo ese legado, combinando nuestras raíces con nuestra propia manera de entender y disfrutar la vitivinicultura.
             </p>
-            <div className="border-y border-bordeaux/20 py-4 text-center">
-              <span aria-hidden="true" className="mx-auto mb-3 block h-px w-12 bg-bordeaux/60" />
-              <p className="font-serif text-lg italic leading-relaxed text-bordeaux md:text-xl">
-                Esperamos que disfruten nuestros vinos tanto como nosotros disfrutamos hacerlos.
-              </p>
-            </div>
+            <p className="font-serif text-lg italic leading-relaxed text-bordeaux md:text-xl">
+              Esperamos que disfruten nuestros vinos tanto como nosotros disfrutamos hacerlos.
+            </p>
           </div>
         </div>
       </section>
