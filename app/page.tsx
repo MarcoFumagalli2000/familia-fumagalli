@@ -13,11 +13,12 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative flex min-h-[88vh] items-center justify-center overflow-hidden">
         <Image
-          src="/images/barricas.png"
-          alt="Barricas de roble de Familia Fumagalli en la bodega"
+          src="/images/hero-familia-historia.jpg"
+          alt=""
           fill
           priority
-          className="scale-105 object-cover blur-[3px]"
+          sizes="100vw"
+          className="scale-110 object-cover blur-[8px]"
         />
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative mx-auto max-w-3xl px-6 text-center text-background">
