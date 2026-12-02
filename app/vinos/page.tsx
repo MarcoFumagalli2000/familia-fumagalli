@@ -46,13 +46,18 @@ export default function WinesPage() {
               className="object-cover"
             />
           </div>
-          <div className="space-y-5">
-            <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
-              {t.wines.terroirBody}
+          <div>
+            <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bordeaux">
+              Nuestra materia prima
             </p>
-            <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
-              {t.wines.tastingBody}
-            </p>
+            <div className="space-y-5">
+              <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
+                {t.wines.terroirBody}
+              </p>
+              <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
+                {t.wines.tastingBody}
+              </p>
+            </div>
           </div>
         </div>
       </section>
