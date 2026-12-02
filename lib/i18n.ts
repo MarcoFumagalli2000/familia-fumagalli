@@ -1,5 +1,12 @@
 export type Locale = 'es'
 
+export type WineProduct = {
+  name: string
+  year: string
+  desc: string
+  image: string
+}
+
 type Dictionary = {
   nav: { home: string; wines: string; media: string; contact: string }
   cta: { visit: string; explore: string; discover: string; send: string;}
@@ -21,7 +28,7 @@ type Dictionary = {
     title: string
     intro: string
     terroirBody: string
-    list: { name: string; year: string; desc: string; notes: string }[]
+    list: WineProduct[]
     tastingBody: string
   }
   media: {
@@ -100,9 +107,42 @@ export const dictionaries: Record<Locale, Dictionary> = {
     terroirBody:
       'Actualmente utilizamos uvas del sur de Mendoza, donde cada uva guarda la esencia de su tierra. Así logramos vinos de sabores intensos y expresivos, donde la riqueza de la fruta se encuentra con la frescura y la elegancia del origen.',
       list: [
-        { name: 'Gran Reserva', year: '2019', desc: 'Nuestro vino insignia, un ensamblaje de Cabernet Sauvignon y Merlot.', notes: 'Cassis, cedro, tabaco y un final prolongado y sedoso.' },
-        { name: 'Sombra', year: '2020', desc: 'Un tinto de expresión pura, elegante y contemporáneo.', notes: 'Frutos rojos, violeta y especias finas.' },
-        { name: 'Blanco de Altura', year: '2022', desc: 'Chardonnay de viñedos de altura, criado en barrica.', notes: 'Cítricos, flor blanca y una mineralidad vibrante.' },
+        {
+          name: 'Malbec - Syrah',
+          year: '2024',
+          desc: 'Nuestro vino insignia, un ensamblaje entre la elegancia del Malbec y la personalidad del Syrah.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: 'Chardonnay',
+          year: '2024',
+          desc: 'Toda la suavidad y las notas frutales propias de la uva.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: 'Sauvignon Blanc',
+          year: '2024',
+          desc: 'En este vino van a poder apreciar notas más cítricas y herbáceas, una expresión de frescura.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: '“Naranjo”',
+          year: '2024',
+          desc: 'Nuestro blend de Chardonnay y Sauvignon Blanc, al cual llamamos “Naranjo” por su particular color, conseguido a base de crianza en barrica de roble tostado. Su carácter dulce y fresco lo hace una gran elección para disfrutarlo a bajas temperaturas en climas cálidos.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: 'Merlot - Syrah',
+          year: '2026',
+          desc: 'Nuestro último tinto, que conserva la personalidad del Syrah y la equilibra con la suavidad propia del Merlot.',
+          image: '/images/merlotinsta.png',
+        },
+        {
+          name: 'Moscatel Rosada',
+          year: '2026',
+          desc: 'Con un hermoso color y carácter floral y afrutado, este vino suave es ideal para servirlo bien fresco.',
+          image: '/images/rosadoinsta.png',
+        },
       ],
       tastingBody:
         'Cada botella es el resultado de un año de trabajo, paciencia y respeto al arte vitivinícola. Te invitamos a descubrirlo.',
