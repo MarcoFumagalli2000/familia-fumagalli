@@ -1,5 +1,12 @@
 export type Locale = 'es'
 
+export type WineProduct = {
+  name: string
+  year: string
+  desc: string
+  image: string
+}
+
 type Dictionary = {
   nav: { home: string; wines: string; media: string; contact: string }
   cta: { visit: string; explore: string; discover: string; send: string;}
@@ -20,10 +27,8 @@ type Dictionary = {
     kicker: string
     title: string
     intro: string
-    terroirTitle: string
     terroirBody: string
-    list: { name: string; year: string; desc: string; notes: string }[]
-    tastingTitle: string
+    list: WineProduct[]
     tastingBody: string
   }
   media: {
@@ -82,7 +87,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       sectionTimeTitle: 'Nuestros Vinos',
       sectionTimeBody:
         'El vino es la suma de todos los terroirs, la aridez de Mendoza, la altura de Salta, y el clima fresco de Tandil. Cada uva lleva la huella de su tierra, y al encontrarse en nuestros vinos, dan lugar a una expresión special, bien Argentina.',
-      sectionEstateTitle: 'Nuestra Familia',
+      sectionEstateTitle: 'Quienes somos',
       sectionEstateBody:
         'Chapeaurouge, Cerro Leones, Tandil. Nuestra bodega se encuentra en el corazon de la Tandilia, entre campos y sierras, un paisaje similar a donde nuestra historia comienzaba..',
       experiencesTitle: 'Tres experiencias de degustación',
@@ -96,20 +101,51 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     wines: {
       kicker: 'Nuestros Vinos',
-      title: 'El arte de una sola gran obra',
-      intro:
-        'Elaboramos un número limitado de vinos, cada uno concebido como la máxima expresión de su añada y de nuestro terroir.',
-      terroirTitle: 'Nuestro terroir',
-      terroirBody:
-        'Suelos volcánicos y aluviales, brisas frescas de la tarde y largas horas de sol definen el carácter de nuestras uvas. Cada parcela se vendimia a mano en el momento preciso de madurez.',
+    title: 'Un homenaje a nuestra historia familiar',
+    intro:
+      'Elaboramos un número limitado de vinos, cada uno criado con el máximo respeto hacia el arte y el producto.',
+    terroirBody:
+      'Actualmente utilizamos uvas del sur de Mendoza, donde cada uva guarda la esencia de su tierra. Así logramos vinos de sabores intensos y expresivos, donde la riqueza de la fruta se encuentra con la frescura y la elegancia del origen.',
       list: [
-        { name: 'Gran Reserva', year: '2019', desc: 'Nuestro vino insignia, un ensamblaje de Cabernet Sauvignon y Merlot.', notes: 'Cassis, cedro, tabaco y un final prolongado y sedoso.' },
-        { name: 'Sombra', year: '2020', desc: 'Un tinto de expresión pura, elegante y contemporáneo.', notes: 'Frutos rojos, violeta y especias finas.' },
-        { name: 'Blanco de Altura', year: '2022', desc: 'Chardonnay de viñedos de altura, criado en barrica.', notes: 'Cítricos, flor blanca y una mineralidad vibrante.' },
+        {
+          name: 'Malbec - Syrah',
+          year: '2024',
+          desc: 'Nuestro vino insignia, un ensamblaje entre la elegancia del Malbec y la personalidad del Syrah.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: 'Chardonnay',
+          year: '2024',
+          desc: 'Toda la suavidad y las notas frutales propias de la uva.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: 'Sauvignon Blanc',
+          year: '2024',
+          desc: 'En este vino van a poder apreciar notas más cítricas y herbáceas, una expresión de frescura.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: '“Naranjo”',
+          year: '2024',
+          desc: 'Nuestro blend de Chardonnay y Sauvignon Blanc, al cual llamamos “Naranjo” por su particular color, conseguido a base de crianza en barrica de roble tostado. Su carácter dulce y fresco lo hace una gran elección para disfrutarlo a bajas temperaturas en climas cálidos.',
+          image: '/images/vintage-bottle.png',
+        },
+        {
+          name: 'Merlot - Syrah',
+          year: '2026',
+          desc: 'Nuestro último tinto, que conserva la personalidad del Syrah y la equilibra con la suavidad propia del Merlot.',
+          image: '/images/merlotinsta.png',
+        },
+        {
+          name: 'Moscatel Rosada',
+          year: '2026',
+          desc: 'Con un hermoso color y carácter floral y afrutado, este vino suave es ideal para servirlo bien fresco.',
+          image: '/images/rosadoinsta.png',
+        },
       ],
-      tastingTitle: 'Notas de cata',
       tastingBody:
-        'Cada botella es el resultado de un año de trabajo paciente en el viñedo y la bodega. Te invitamos a descubrir su historia copa a copa.',
+        'Cada botella es el resultado de un año de trabajo, paciencia y respeto al arte vitivinícola. Te invitamos a descubrirlo.',
     },
     media: {
       kicker: 'Contenido',
