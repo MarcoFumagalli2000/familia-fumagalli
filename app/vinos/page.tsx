@@ -11,43 +11,38 @@ export default function WinesPage() {
   return (
     <>
       {/* Page header */}
-      <section className="border-b border-border bg-footer py-20">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bordeaux">{t.wines.kicker}</p>
+      <section className="relative flex min-h-[42vh] items-center justify-center overflow-hidden">
+        <Image
+          src="/images/familia-vendimia-historica.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="scale-110 object-cover blur-[8px]"
+        />
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="relative mx-auto max-w-4xl px-6 text-center text-background">
+          <p className="mb-4 text-xs uppercase tracking-[0.3em] text-background/80">
+            {t.wines.kicker}
+          </p>
           <h1 className="text-balance font-serif text-5xl leading-tight md:text-6xl">
             {t.wines.title}
           </h1>
-          <p className="mx-auto mt-6 max-w-xl text-pretty leading-relaxed text-muted-foreground">
+          <p className="mx-auto mt-6 max-w-2xl text-pretty leading-relaxed text-background/90">
             {t.wines.intro}
           </p>
         </div>
       </section>
 
-      {/* Terroir */}
-      <section className="bg-background py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 md:grid-cols-2">
-          <div className="relative aspect-[3/4] overflow-hidden">
-            <Image
-              src="/images/wine-pour.png"
-              alt="Servicio de vino tinto en copa"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div>
-            <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bordeaux">
-              {t.wines.terroirTitle}
-            </p>
-            <h2 className="text-balance font-serif text-4xl leading-tight md:text-5xl">
-              {t.wines.tastingTitle}
-            </h2>
-            <p className="mt-6 text-pretty leading-relaxed text-muted-foreground">
-              {t.wines.terroirBody}
-            </p>
-            <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
-              {t.wines.tastingBody}
-            </p>
-          </div>
+      {/* Winery story */}
+      <section className="bg-background py-12 md:py-20">
+        <div className="mx-auto max-w-4xl space-y-5 px-6">
+          <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
+            {t.wines.terroirBody}
+          </p>
+          <p className="text-pretty font-serif text-lg leading-relaxed text-foreground/85 md:text-xl">
+            {t.wines.tastingBody}
+          </p>
         </div>
       </section>
 
