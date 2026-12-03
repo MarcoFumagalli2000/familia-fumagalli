@@ -46,7 +46,7 @@ type Dictionary = {
     emailTitle: string
     emailNote: string
     formName: string
-    formEmail: string
+    formSubject: string
     formMessage: string
     submitButton: string
     hoursTitle: string
@@ -163,7 +163,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       emailNote:
         'Al enviar, se abrirá tu aplicación de correo con el mensaje listo para revisar y enviar.',
       formName: 'Nombre',
-      formEmail: 'Correo electrónico',
+      formSubject: 'Asunto',
       formMessage: '¿Qué vino te interesa?',
       submitButton: 'Abrir email',
       hoursTitle: 'Horarios',

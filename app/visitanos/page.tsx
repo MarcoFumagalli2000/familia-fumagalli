@@ -76,14 +76,13 @@ export default function ContactPage() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className={labelClass}>
-                    {t.contact.formEmail}
+                  <label htmlFor="subject" className={labelClass}>
+                    {t.contact.formSubject}
                   </label>
                   <input
-                    id="email"
-                    name="Correo electrónico"
-                    type="email"
-                    autoComplete="email"
+                    id="subject"
+                    name="Asunto"
+                    type="text"
                     required
                     className={`w-full ${inputClass}`}
                   />
