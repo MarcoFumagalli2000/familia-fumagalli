@@ -14,7 +14,7 @@ export default function WinesPage() {
       {/* Page header */}
       <section className="relative flex min-h-[42vh] items-center justify-center overflow-hidden">
         <Image
-          src="/images/familia-vendimia-historica.jpg"
+          src="/images/tandil-sierras.avif"
           alt=""
           fill
           priority

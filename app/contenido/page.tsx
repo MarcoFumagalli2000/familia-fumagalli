@@ -5,7 +5,7 @@ export default function AboutPage() {
     <>
       <section className="relative flex min-h-[34vh] items-center justify-center overflow-hidden">
         <Image
-          src="/images/tandil-sierras.avif"
+          src="/images/familia-vendimia-historica.jpg"
           alt=""
           fill
           priority
@@ -33,8 +33,8 @@ export default function AboutPage() {
           <div className="grid items-center gap-5 md:grid-cols-[0.9fr_1.1fr] md:gap-12">
             <div className="relative aspect-[4/3] overflow-hidden">
               <Image
-                src="/images/luciano-fumagalli.png"
-                alt="Luciano Fumagalli, cuya tradición familiar inspiró el proyecto"
+                src="/images/luciano-caminando.jpg"
+                alt="Luciano Fumagalli caminando por el campo, con un paisaje montañoso al fondo"
                 fill
                 sizes="(min-width: 768px) 40vw, 100vw"
                 className="object-cover"
