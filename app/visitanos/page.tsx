@@ -34,7 +34,7 @@ export default function ContactPage() {
             {t.contact.intro}
           </p>
           <a
-            href="https://wa.me/5492494672736?text=Hola%2C%20quisiera%20consultar%20por%20una%20botella%20de%20Familia%20Fumagalli."
+            href="https://wa.me/5492494672736?text=Hola%2C%20quisiera%20saber%20qu%C3%A9%20vinos%20tienen%20disponibles%20y%20sus%20precios.%20Gracias."
             target="_blank"
             rel="noopener noreferrer"
             className="mt-8 inline-flex h-12 items-center justify-center gap-3 bg-bordeaux px-8 text-xs uppercase tracking-[0.16em] text-bordeaux-foreground transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background"
