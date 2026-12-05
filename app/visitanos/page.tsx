@@ -19,7 +19,7 @@ export default function ContactPage() {
           src="/images/contacto-lago.jpg"
           alt=""
           fill
-          className="scale-110 object-cover blur-[10px]"
+          className="scale-110 object-cover blur-[5px]"
           sizes="100vw"
         />
         <div className="absolute inset-0 bg-black/55" />
