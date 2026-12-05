@@ -16,10 +16,10 @@ export default function ContactPage() {
       {/* Contact header */}
       <section className="relative overflow-hidden py-20 md:py-24">
         <Image
-          src="/images/tasting.png"
-          alt="Copa de vino tinto para compartir"
+          src="/images/contacto-lago.jpg"
+          alt=""
           fill
-          className="object-cover"
+          className="scale-110 object-cover blur-[10px]"
           sizes="100vw"
         />
         <div className="absolute inset-0 bg-black/55" />
