@@ -30,6 +30,8 @@ type Dictionary = {
     terroirBody: string
     list: WineProduct[]
     tastingBody: string
+    ctaTitle: string
+    ctaButton: string
   }
   media: {
     kicker: string
@@ -142,6 +144,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
       tastingBody:
         'Cada botella es el resultado de un año de trabajo, paciencia y respeto al arte vitivinícola. Te invitamos a descubrirlo.',
+      ctaTitle: 'Conseguí tu botella',
+      ctaButton: 'Escribinos',
     },
     media: {
       kicker: 'Contenido',

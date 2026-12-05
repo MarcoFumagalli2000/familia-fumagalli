@@ -66,23 +66,25 @@ export default function WinesPage() {
       <WineCarousel products={t.wines.list} />
 
       {/* CTA */}
-      <section className="relative overflow-hidden py-28">
+      <section className="relative overflow-hidden py-24 md:py-28">
         <Image
-          src="/images/barrel-room.png"
-          alt="Sala de barricas de la bodega"
+          src="/images/barricas-call-to-action.png"
+          alt=""
           fill
+          sizes="100vw"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative mx-auto max-w-2xl px-6 text-center text-background">
           <h2 className="text-balance font-serif text-4xl leading-tight md:text-5xl">
-            {t.home.experiencesTitle}
+            {t.wines.ctaTitle}
           </h2>
           <Link
             href="/visitanos"
-            className="mt-8 inline-flex h-12 items-center gap-2 bg-bordeaux px-8 text-xs uppercase tracking-[0.18em] text-bordeaux-foreground transition-opacity hover:opacity-90"
+            className="mt-8 inline-flex h-12 items-center gap-2 bg-bordeaux px-8 text-xs uppercase tracking-[0.18em] text-bordeaux-foreground transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background"
           >
-            <ArrowRight className="size-4" />
+            {t.wines.ctaButton}
+            <ArrowRight aria-hidden="true" className="size-4" />
           </Link>
         </div>
       </section>
