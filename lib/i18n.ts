@@ -30,6 +30,8 @@ type Dictionary = {
     terroirBody: string
     list: WineProduct[]
     tastingBody: string
+    ctaTitle: string
+    ctaButton: string
   }
   media: {
     kicker: string
@@ -42,19 +44,15 @@ type Dictionary = {
     kicker: string
     title: string
     intro: string
+    whatsappCta: string
+    emailTitle: string
+    emailNote: string
     formName: string
-    formLastName: string
-    formEmail: string
-    formDate: string
-    formGuests: string
-    formExperience: string
+    formSubject: string
     formMessage: string
-    success: string
+    submitButton: string
     hoursTitle: string
     hours: { day: string; time: string }[]
-    addressTitle: string
-    address: string
-    phoneLabel: string
   }
   footer: {
     tagline: string
@@ -146,6 +144,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
       tastingBody:
         'Cada botella es el resultado de un año de trabajo, paciencia y respeto al arte vitivinícola. Te invitamos a descubrirlo.',
+      ctaTitle: 'Conseguí tu botella',
+      ctaButton: 'Escribinos',
     },
     media: {
       kicker: 'Contenido',
@@ -159,27 +159,23 @@ export const dictionaries: Record<Locale, Dictionary> = {
       galleryTitle: 'Galería',
     },
     contact: {
-      kicker: 'Visítanos',
-      title: 'Planifica tu visita',
-      intro:
-        'Reserva una experiencia en la finca. Completa el formulario y nuestro equipo confirmará tu visita por correo.',
+      kicker: 'Contacto',
+      title: 'Escribinos para conseguir tu botella',
+      intro: 'Contanos qué vinos te interesan y te ayudamos a conseguirlos.',
+      whatsappCta: 'Consultar por WhatsApp',
+      emailTitle: 'Mandanos un email',
+      emailNote:
+        'Al enviar, se abrirá tu aplicación de correo con el mensaje listo para revisar y enviar.',
       formName: 'Nombre',
-      formLastName: 'Apellido',
-      formEmail: 'Correo electrónico',
-      formDate: 'Fecha preferida',
-      formGuests: 'Número de invitados',
-      formExperience: 'Experiencia',
-      formMessage: 'Mensaje (opcional)',
-      success: '¡Gracias! Hemos recibido tu solicitud y te responderemos muy pronto.',
+      formSubject: 'Asunto',
+      formMessage: '¿Qué vino te interesa?',
+      submitButton: 'Abrir email',
       hoursTitle: 'Horarios',
       hours: [
         { day: 'Lunes – Viernes', time: '10:00 – 18:00' },
         { day: 'Sábado', time: '10:00 – 20:00' },
         { day: 'Domingo', time: '11:00 – 16:00' },
       ],
-      addressTitle: 'Dónde estamos',
-      address: 'Camino de los Viñedos, km 12 · Valle del Sol',
-      phoneLabel: 'Teléfono',
     },
     footer: {
       tagline: 'Transmitiendo nuestra historia, desde Carate Brianza a Cerro Leones.',
