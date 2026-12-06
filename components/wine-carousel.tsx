@@ -17,7 +17,7 @@ export function WineCarousel({ products }: WineCarouselProps) {
     if (!carousel) return
 
     const firstCard = carousel.querySelector<HTMLElement>('[data-wine-card]')
-    const distance = (firstCard?.getBoundingClientRect().width ?? carousel.clientWidth) + 24
+    const distance = (firstCard?.getBoundingClientRect().width ?? carousel.clientWidth) + 16
     const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches
       ? 'auto'
       : 'smooth'
@@ -56,13 +56,13 @@ export function WineCarousel({ products }: WineCarouselProps) {
           aria-roledescription="carrusel"
           aria-label="Productos de Familia Fumagalli"
           tabIndex={0}
-          className="flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bordeaux motion-safe:scroll-smooth"
+          className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bordeaux motion-safe:scroll-smooth"
         >
           {products.map((wine) => (
             <article
               key={`${wine.name}-${wine.year}`}
               data-wine-card
-              className="flex w-[85%] flex-none snap-start flex-col border border-border bg-background sm:w-[calc((100%_-_1.5rem)/2)] xl:w-[calc((100%_-_3rem)/3)]"
+              className="flex w-[85%] flex-none snap-start flex-col border border-border bg-background sm:w-[calc((100%_-_1rem)/2)] xl:w-[calc((100%_-_2rem)/3)]"
             >
               <div className="relative aspect-[173/256] overflow-hidden bg-muted">
                 <Image
@@ -71,6 +71,10 @@ export function WineCarousel({ products }: WineCarouselProps) {
                   fill
                   sizes="(min-width: 1280px) 380px, (min-width: 640px) 45vw, 85vw"
                   className="object-cover"
+                  style={{
+                    transform: `translateY(${wine.imageOffsetY}%) scale(1.08)`,
+                    transformOrigin: 'center',
+                  }}
                 />
               </div>
               <div className="flex flex-1 flex-col p-6 md:p-7">
