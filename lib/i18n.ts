@@ -5,6 +5,7 @@ export type WineProduct = {
   year: string
   desc: string
   image: string
+  imageOffsetY: number
 }
 
 type Dictionary = {
@@ -110,48 +111,56 @@ export const dictionaries: Record<Locale, Dictionary> = {
           year: '2024',
           desc: 'Nuestro vino insignia, un ensamblaje entre la elegancia del Malbec y la personalidad del Syrah.',
           image: '/images/malbec-syrah-2024.jpg',
+          imageOffsetY: 0,
         },
         {
           name: 'Pinot Noir',
           year: '2026',
           desc: 'Elegante, sutil y cautivador. Nuestro Pinot Noir, con su característico color rubí, es una invitación a descubrir la delicadeza en su máxima expresión.',
           image: '/images/pinot-noir-2026.jpg',
+          imageOffsetY: -2.5,
         },
         {
           name: 'Cabernet Franc',
           year: '2025',
           desc: 'Un vino con personalidad, fresco y fácil de disfrutar.',
           image: '/images/cabernet-franc-2025.jpg',
+          imageOffsetY: 0.5,
         },
         {
           name: 'Merlot - Syrah',
           year: '2026',
           desc: 'Nuestro último tinto, que conserva la personalidad del Syrah y la equilibra con la suavidad propia del Merlot.',
           image: '/images/merlot-syrah-2026.jpg',
+          imageOffsetY: -0.5,
         },
         {
           name: 'Chardonnay',
           year: '2024',
           desc: 'Toda la suavidad y las notas frutales propias de la uva.',
           image: '/images/chardonnay-2024.jpg',
+          imageOffsetY: 0.5,
         },
         {
           name: 'Sauvignon Blanc',
           year: '2024',
           desc: 'En este vino van a poder apreciar notas más cítricas y herbáceas, una expresión de frescura.',
           image: '/images/sauvignon-blanc-2024.jpg',
+          imageOffsetY: -0.5,
         },
         {
           name: '“Naranjo”',
           year: '2024',
           desc: 'Nuestro blend de Chardonnay y Sauvignon Blanc, al cual llamamos “Naranjo” por su particular color, conseguido a base de crianza en barrica de roble tostado. Su carácter dulce y fresco lo hace una gran elección para disfrutarlo a bajas temperaturas en climas cálidos.',
           image: '/images/naranjo-2024.jpg',
+          imageOffsetY: 0.5,
         },
         {
           name: 'Moscatel Rosada',
           year: '2026',
           desc: 'Con un hermoso color y carácter floral y afrutado, este vino suave es ideal para servirlo bien fresco.',
           image: '/images/moscatel-rosada-2026.jpg',
+          imageOffsetY: -0.5,
         },
       ],
       tastingBody:

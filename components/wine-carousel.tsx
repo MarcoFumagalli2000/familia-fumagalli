@@ -71,6 +71,10 @@ export function WineCarousel({ products }: WineCarouselProps) {
                   fill
                   sizes="(min-width: 1280px) 380px, (min-width: 640px) 45vw, 85vw"
                   className="object-cover"
+                  style={{
+                    transform: `translateY(${wine.imageOffsetY}%) scale(1.08)`,
+                    transformOrigin: 'center',
+                  }}
                 />
               </div>
               <div className="flex flex-1 flex-col p-6 md:p-7">
