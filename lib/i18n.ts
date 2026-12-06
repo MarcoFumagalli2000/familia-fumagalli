@@ -88,7 +88,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         'El vino es la suma de todos los terroirs, la aridez de Mendoza, la altura de Salta, y el clima fresco de Tandil. Cada uva lleva la huella de su tierra, y al encontrarse en nuestros vinos, dan lugar a una expresión special, bien Argentina.',
       sectionEstateTitle: 'Quienes somos',
       sectionEstateBody:
-        'Chapeaurouge, Cerro Leones, Tandil. Nuestra bodega se encuentra en el corazon de la Tandilia, entre campos y sierras, un paisaje similar a donde nuestra historia comienzaba..',
+        'De Carate Brianza a Tandil, conozcan la historia que guía y embellece nuestro vino...',
       experiencesTitle: 'Tres experiencias de degustación',
       experiencesBody:
         'Lo que viviran cuando visiten nuestra bodega,',
