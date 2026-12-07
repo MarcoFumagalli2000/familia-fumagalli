@@ -71,7 +71,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     home: {
       heroKicker: 'Familia Fumagalli',
-      heroTitle: 'Transmitiendo nuestra historia, desde Carate Brianza a Cerro Leones.',
+      heroTitle: 'Transmitiendo nuestra historia, desde Carate Brianza a Tandil.',
             quote: 'El vino es la suma de todos los terroirs...',
       quoteAuthor: 'Michel Rolland',
       sectionTimeTitle: 'Nuestros Vinos',
@@ -187,7 +187,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
     },
     footer: {
-      tagline: 'Transmitiendo nuestra historia, desde Carate Brianza a Cerro Leones.',
+      tagline: 'Transmitiendo nuestra historia, desde Carate Brianza a Tandil.',
       navTitle: 'Navegación',
       rights: 'Todos los derechos reservados.',
     },
