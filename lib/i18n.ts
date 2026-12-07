@@ -76,7 +76,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       quoteAuthor: 'Michel Rolland',
       sectionTimeTitle: 'Nuestros Vinos',
       sectionTimeBody:
-        'El vino es la suma de todos los terroirs, la aridez de Mendoza, la altura de Salta, y el clima fresco de Tandil. Cada uva lleva la huella de su tierra, y al encontrarse en nuestros vinos, dan lugar a una expresión special, bien Argentina.',
+        'El vino es la suma de todos los terroirs, la aridez de Mendoza, la altura de Salta, y la amplitud térmica de Tandil. Cada uva lleva la huella de su tierra, y al encontrarse en nuestros vinos, dan lugar a una expresión special, bien Argentina.',
       sectionEstateTitle: 'Quienes somos',
       sectionEstateBody:
         'De Carate Brianza a Tandil, conozcan la historia que guía y embellece nuestro vino...',
