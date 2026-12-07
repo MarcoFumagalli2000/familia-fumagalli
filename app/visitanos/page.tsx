@@ -106,7 +106,7 @@ export default function ContactPage() {
               width={144}
               height={144}
               sizes="144px"
-              className="mx-auto mt-6 size-36 object-contain opacity-80 mix-blend-multiply"
+              className="mx-auto mt-16 size-36 object-contain opacity-80 mix-blend-multiply lg:mt-20"
             />
           </aside>
         </div>
