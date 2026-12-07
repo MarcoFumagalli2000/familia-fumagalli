@@ -7,9 +7,7 @@ import { useLanguage } from '@/components/language-provider'
 export default function ContactPage() {
   const { t } = useLanguage()
 
-  const inputClass =
-    'h-11 border border-border bg-background px-3 text-sm outline-none transition-colors focus:border-bordeaux'
-  const labelClass = 'mb-2 block text-xs uppercase tracking-[0.16em] text-foreground/70'
+  const labelClass = 'sr-only'
 
   return (
     <>
@@ -51,44 +49,12 @@ export default function ContactPage() {
             <h2 className="font-serif text-3xl leading-tight md:text-4xl">
               {t.contact.emailTitle}
             </h2>
-            <p className="mt-3 max-w-xl leading-relaxed text-muted-foreground">
-              {t.contact.emailNote}
-            </p>
-
             <form
               action="mailto:familiafumagallivinos@gmail.com?subject=Consulta%20por%20vinos"
               method="post"
               encType="text/plain"
               className="mt-8 flex flex-col gap-6"
             >
-              <div className="grid gap-6 sm:grid-cols-2">
-                <div>
-                  <label htmlFor="name" className={labelClass}>
-                    {t.contact.formName}
-                  </label>
-                  <input
-                    id="name"
-                    name="Nombre"
-                    type="text"
-                    autoComplete="name"
-                    required
-                    className={`w-full ${inputClass}`}
-                  />
-                </div>
-                <div>
-                  <label htmlFor="subject" className={labelClass}>
-                    {t.contact.formSubject}
-                  </label>
-                  <input
-                    id="subject"
-                    name="Asunto"
-                    type="text"
-                    required
-                    className={`w-full ${inputClass}`}
-                  />
-                </div>
-              </div>
-
               <div>
                 <label htmlFor="message" className={labelClass}>
                   {t.contact.formMessage}
@@ -96,9 +62,10 @@ export default function ContactPage() {
                 <textarea
                   id="message"
                   name="Mensaje"
-                  rows={4}
+                  rows={6}
+                  placeholder={t.contact.formMessage}
                   required
-                  className="w-full resize-y border border-border bg-background px-3 py-2 text-sm outline-none transition-colors focus:border-bordeaux"
+                  className="min-h-48 w-full resize-y border border-border bg-background px-4 py-3 text-sm leading-relaxed outline-none transition-colors placeholder:text-muted-foreground focus:border-bordeaux"
                 />
               </div>
 
@@ -127,6 +94,14 @@ export default function ContactPage() {
                       </li>
                     ))}
                   </ul>
+                  <Image
+                    src="/images/escudo-fumagalli-contacto.jpg"
+                    alt="Escudo familiar con un castillo y ornamentos heráldicos"
+                    width={96}
+                    height={96}
+                    sizes="96px"
+                    className="mt-5 size-20 object-contain opacity-80 mix-blend-multiply"
+                  />
                 </div>
               </div>
             </div>
