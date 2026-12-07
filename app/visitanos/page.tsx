@@ -49,6 +49,9 @@ export default function ContactPage() {
             <h2 className="font-serif text-3xl leading-tight md:text-4xl">
               {t.contact.emailTitle}
             </h2>
+            <p className="mt-3 max-w-xl leading-relaxed text-muted-foreground">
+              {t.contact.emailNote}
+            </p>
             <form
               action="mailto:familiafumagallivinos@gmail.com?subject=Consulta%20por%20vinos"
               method="post"
@@ -94,17 +97,17 @@ export default function ContactPage() {
                       </li>
                     ))}
                   </ul>
-                  <Image
-                    src="/images/escudo-fumagalli-contacto.jpg"
-                    alt="Escudo familiar con un castillo y ornamentos heráldicos"
-                    width={96}
-                    height={96}
-                    sizes="96px"
-                    className="mt-5 size-20 object-contain opacity-80 mix-blend-multiply"
-                  />
                 </div>
               </div>
             </div>
+            <Image
+              src="/images/escudo-fumagalli-contacto.jpg"
+              alt="Escudo familiar con un castillo y ornamentos heráldicos"
+              width={144}
+              height={144}
+              sizes="144px"
+              className="mx-auto mt-6 size-36 object-contain opacity-80 mix-blend-multiply"
+            />
           </aside>
         </div>
       </section>

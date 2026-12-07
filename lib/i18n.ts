@@ -47,6 +47,7 @@ type Dictionary = {
     intro: string
     whatsappCta: string
     emailTitle: string
+    emailNote: string
     formMessage: string
     submitButton: string
     hoursTitle: string
@@ -182,6 +183,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       intro: 'Contanos qué vinos te interesan y te ayudamos a conseguirlos.',
       whatsappCta: 'Consultar por WhatsApp',
       emailTitle: 'Mandanos un email',
+      emailNote: 'Manden un email y nos pondremos en contacto con ustedes.',
       formMessage: 'Escribí tu mensaje',
       submitButton: 'Abrir email',
       hoursTitle: 'Horarios',
