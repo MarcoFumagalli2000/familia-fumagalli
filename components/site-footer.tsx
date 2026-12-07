@@ -1,15 +1,15 @@
 'use client'
 
 import Link from 'next/link'
-import { useState } from 'react'
-import { Check } from 'lucide-react'
+import { usePathname } from 'next/navigation'
 import { useLanguage } from '@/components/language-provider'
 import { BrandMark } from '@/components/brand-mark'
 import { FacebookIcon, InstagramIcon, WhatsappIcon } from '@/components/social-icons'
 
 export function SiteFooter() {
   const { t } = useLanguage()
-  const [subscribed, setSubscribed] = useState(false)
+  const pathname = usePathname()
+  const hideContactForm = pathname === '/visitanos'
 
   const links = [
     { href: '/', label: t.nav.home },
@@ -24,19 +24,13 @@ export function SiteFooter() {
     { href: 'https://wa.me/5492494672736', label: 'WhatsApp', Icon: WhatsappIcon },
   ]
 
-  function handleSubscribe(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault()
-    setSubscribed(true)
-    e.currentTarget.reset()
-  }
-
   return (
     <footer className="mt-auto">
       {/* Main footer — slightly darker white than the body */}
       <div className="border-t border-border bg-footer text-footer-foreground">
-        <div className="mx-auto grid w-full max-w-7xl gap-12 px-6 py-16 md:grid-cols-12">
+        <div className={`mx-auto grid w-full max-w-7xl gap-12 px-6 ${hideContactForm ? 'py-10' : 'py-16'} md:grid-cols-12`}>
           {/* Brand + navigation */}
-          <div className="md:col-span-6">
+          <div className={hideContactForm ? 'md:col-span-12' : 'md:col-span-6'}>
             <BrandMark />
             <p className="mt-6 max-w-sm text-pretty leading-relaxed text-muted-foreground">
               {t.footer.tagline}
@@ -60,51 +54,37 @@ export function SiteFooter() {
             </nav>
           </div>
 
-          {/* Subscribe form */}
-          <div className="md:col-span-6">
-            <h3 className="mb-4 text-xs uppercase tracking-[0.24em] text-bordeaux">
-              {t.footer.subscribeTitle}
-            </h3>
-            <p className="mb-5 text-base leading-relaxed text-muted-foreground">
-              {t.footer.subscribeBody}
-            </p>
-            <form onSubmit={handleSubscribe} className="flex flex-col gap-3">
-              <div className="grid gap-3 sm:grid-cols-2">
-                <input
-                  type="text"
-                  required
-                  aria-label={t.footer.firstName}
-                  placeholder={t.footer.firstName}
-                  className="h-11 border border-border bg-background px-3 text-base outline-none transition-colors focus:border-bordeaux"
-                />
-                <input
-                  type="text"
-                  required
-                  aria-label={t.footer.lastName}
-                  placeholder={t.footer.lastName}
-                  className="h-11 border border-border bg-background px-3 text-base outline-none transition-colors focus:border-bordeaux"
-                />
-              </div>
-              <input
-                type="email"
-                required
-                aria-label={t.footer.email}
-                placeholder={t.footer.email}
-                className="h-11 border border-border bg-background px-3 text-base outline-none transition-colors focus:border-bordeaux"
-              />
-              <button
-                type="submit"
-                className="mt-1 inline-flex h-11 items-center justify-center bg-bordeaux px-6 text-sm uppercase tracking-[0.18em] text-bordeaux-foreground transition-opacity hover:opacity-90"
+          {!hideContactForm && (
+            <div className="md:col-span-6">
+              <h3 className="mb-4 text-xs uppercase tracking-[0.24em] text-bordeaux">
+                {t.contact.emailTitle}
+              </h3>
+              <form
+                action="mailto:familiafumagallivinos@gmail.com?subject=Consulta%20por%20vinos"
+                method="post"
+                encType="text/plain"
+                className="flex flex-col gap-3"
               >
-                {t.footer.subscribe}
-              </button>
-              {subscribed && (
-                <p className="flex items-center gap-2 text-base text-bordeaux">
-                  <Check className="size-4" /> {t.footer.subscribed}
-                </p>
-              )}
-            </form>
-          </div>
+                <label htmlFor="footer-message" className="sr-only">
+                  {t.contact.formMessage}
+                </label>
+                <textarea
+                  id="footer-message"
+                  name="Mensaje"
+                  rows={3}
+                  placeholder={t.contact.formMessage}
+                  required
+                  className="min-h-28 w-full resize-y border border-border bg-background px-3 py-2 text-base leading-relaxed outline-none transition-colors placeholder:text-muted-foreground focus:border-bordeaux"
+                />
+                <button
+                  type="submit"
+                  className="mt-1 inline-flex h-11 items-center justify-center bg-bordeaux px-6 text-sm uppercase tracking-[0.18em] text-bordeaux-foreground transition-opacity hover:opacity-90"
+                >
+                  {t.contact.submitButton}
+                </button>
+              </form>
+            </div>
+          )}
 
         </div>
       </div>

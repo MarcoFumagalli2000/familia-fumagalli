@@ -56,13 +56,6 @@ type Dictionary = {
   footer: {
     tagline: string
     navTitle: string
-    subscribeTitle: string
-    subscribeBody: string
-    firstName: string
-    lastName: string
-    email: string
-    subscribe: string
-    subscribed: string
     rights: string
   }
 }
@@ -185,7 +178,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       emailTitle: 'Mandanos un email',
       emailNote: 'Manden un email y nos pondremos en contacto con ustedes.',
       formMessage: 'Escribí tu mensaje',
-      submitButton: 'Abrir email',
+      submitButton: 'Enviar',
       hoursTitle: 'Horarios',
       hours: [
         { day: 'Lunes – Viernes', time: '10:00 – 18:00' },
@@ -196,13 +189,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       tagline: 'Transmitiendo nuestra historia, desde Carate Brianza a Cerro Leones.',
       navTitle: 'Navegación',
-      subscribeTitle: 'Recibe nuestra información',
-      subscribeBody: 'Déjanos tus datos y te enviaremos un correo con información y horarios de la bodega.',
-      firstName: 'Nombre',
-      lastName: 'Apellido',
-      email: 'Correo electrónico',
-      subscribe: 'Suscribirme',
-      subscribed: '¡Gracias por suscribirte!',
       rights: 'Todos los derechos reservados.',
     },
   },
