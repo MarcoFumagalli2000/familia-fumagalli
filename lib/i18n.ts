@@ -48,8 +48,6 @@ type Dictionary = {
     whatsappCta: string
     emailTitle: string
     emailNote: string
-    formName: string
-    formSubject: string
     formMessage: string
     submitButton: string
     hoursTitle: string
@@ -58,13 +56,6 @@ type Dictionary = {
   footer: {
     tagline: string
     navTitle: string
-    subscribeTitle: string
-    subscribeBody: string
-    firstName: string
-    lastName: string
-    email: string
-    subscribe: string
-    subscribed: string
     rights: string
   }
 }
@@ -80,12 +71,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     home: {
       heroKicker: 'Familia Fumagalli',
-      heroTitle: 'Transmitiendo nuestra historia, desde Carate Brianza a Cerro Leones.',
+      heroTitle: 'Transmitiendo nuestra historia, desde Carate Brianza a Tandil.',
             quote: 'El vino es la suma de todos los terroirs...',
       quoteAuthor: 'Michel Rolland',
       sectionTimeTitle: 'Nuestros Vinos',
       sectionTimeBody:
-        'El vino es la suma de todos los terroirs, la aridez de Mendoza, la altura de Salta, y el clima fresco de Tandil. Cada uva lleva la huella de su tierra, y al encontrarse en nuestros vinos, dan lugar a una expresión special, bien Argentina.',
+        'El vino es la suma de todos los terroirs, la aridez de Mendoza, la altura de Salta, y la amplitud térmica de Tandil. Cada uva lleva la huella de su tierra, y al encontrarse en nuestros vinos, dan lugar a una expresión special, bien Argentina.',
       sectionEstateTitle: 'Quienes somos',
       sectionEstateBody:
         'De Carate Brianza a Tandil, conozcan la historia que guía y embellece nuestro vino...',
@@ -185,12 +176,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       intro: 'Contanos qué vinos te interesan y te ayudamos a conseguirlos.',
       whatsappCta: 'Consultar por WhatsApp',
       emailTitle: 'Mandanos un email',
-      emailNote:
-        'Al enviar, se abrirá tu aplicación de correo con el mensaje listo para revisar y enviar.',
-      formName: 'Nombre',
-      formSubject: 'Asunto',
-      formMessage: '¿Qué vino te interesa?',
-      submitButton: 'Abrir email',
+      emailNote: 'Manden un email y nos pondremos en contacto con ustedes.',
+      formMessage: 'Escribí tu mensaje',
+      submitButton: 'Enviar',
       hoursTitle: 'Horarios',
       hours: [
         { day: 'Lunes – Viernes', time: '10:00 – 18:00' },
@@ -199,15 +187,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
     },
     footer: {
-      tagline: 'Transmitiendo nuestra historia, desde Carate Brianza a Cerro Leones.',
+      tagline: 'Transmitiendo nuestra historia, desde Carate Brianza a Tandil.',
       navTitle: 'Navegación',
-      subscribeTitle: 'Recibe nuestra información',
-      subscribeBody: 'Déjanos tus datos y te enviaremos un correo con información y horarios de la bodega.',
-      firstName: 'Nombre',
-      lastName: 'Apellido',
-      email: 'Correo electrónico',
-      subscribe: 'Suscribirme',
-      subscribed: '¡Gracias por suscribirte!',
       rights: 'Todos los derechos reservados.',
     },
   },

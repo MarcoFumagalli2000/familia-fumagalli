@@ -72,7 +72,7 @@ export default function WinesPage() {
           alt=""
           fill
           sizes="100vw"
-          className="object-cover"
+          className="scale-105 object-cover blur-[3px]"
         />
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative mx-auto max-w-2xl px-6 text-center text-background">
