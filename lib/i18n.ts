@@ -54,7 +54,6 @@ type Dictionary = {
     hours: { day: string; time: string }[]
   }
   footer: {
-    tagline: string
     navTitle: string
     rights: string
   }
@@ -187,7 +186,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
     },
     footer: {
-      tagline: 'Transmitiendo nuestra historia, desde Carate Brianza a Tandil.',
       navTitle: 'Navegación',
       rights: 'Todos los derechos reservados.',
     },
