@@ -19,7 +19,7 @@ export function SiteFooter() {
   ]
 
   const socials = [
-    { href: 'https://facebook.com', label: 'Facebook', Icon: FacebookIcon },
+    { href: 'https://facebook.com/profile.php?id=61597279972969', label: 'Facebook', Icon: FacebookIcon },
     { href: 'https://www.instagram.com/familiafumagalli/', label: 'Instagram', Icon: InstagramIcon },
     { href: 'https://wa.me/5492494672736', label: 'WhatsApp', Icon: WhatsappIcon },
   ]
