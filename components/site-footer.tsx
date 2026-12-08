@@ -31,9 +31,6 @@ export function SiteFooter() {
         <div className={`mx-auto grid w-full max-w-7xl gap-8 px-6 ${hideContactForm ? 'py-8' : 'py-10'} md:grid-cols-12`}>
           <div className="md:col-span-6">
             <BrandMark />
-            <p className="mt-4 max-w-sm text-pretty leading-relaxed text-muted-foreground">
-              {t.footer.tagline}
-            </p>
             {!hideContactForm && (
               <nav className="mt-5" aria-label="Navegación de pie de página">
                 <h3 className="mb-3 text-xs uppercase tracking-[0.24em] text-bordeaux">
