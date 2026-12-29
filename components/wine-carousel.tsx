@@ -62,14 +62,14 @@ export function WineCarousel({ products }: WineCarouselProps) {
             <article
               key={`${wine.name}-${wine.year}`}
               data-wine-card
-              className="flex w-[85%] flex-none snap-start flex-col border border-border bg-background sm:w-[calc((100%_-_1rem)/2)] xl:w-[calc((100%_-_2rem)/3)]"
+              className="flex w-full flex-none snap-start flex-col border border-border bg-background sm:w-[calc((100%_-_1rem)/2)] xl:w-[calc((100%_-_2rem)/3)]"
             >
               <div className="relative aspect-[173/256] overflow-hidden bg-muted">
                 <Image
                   src={wine.image}
                   alt={`Botella de ${wine.name} ${wine.year}`}
                   fill
-                  sizes="(min-width: 1280px) 380px, (min-width: 640px) 45vw, 85vw"
+                  sizes="(min-width: 1280px) 380px, (min-width: 640px) 45vw, calc(100vw - 3rem)"
                   className="object-cover"
                   style={{
                     transform: `translateY(${wine.imageOffsetY}%) scale(1.08)`,
