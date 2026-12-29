@@ -56,7 +56,7 @@ export function WineCarousel({ products }: WineCarouselProps) {
           aria-roledescription="carrusel"
           aria-label="Productos de Familia Fumagalli"
           tabIndex={0}
-          className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bordeaux motion-safe:scroll-smooth"
+          className="-mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bordeaux motion-safe:scroll-smooth sm:mx-0"
         >
           {products.map((wine) => (
             <article
